@@ -13,6 +13,17 @@ day.
 - estimate_arrival_rates(): estimates hourly arrival rates from observed trips and bike
 availability
 - simulate_arrivals(): use the estimated rates to simulate user arrivals
+- allocate_proportional(): splits a fleet into bikes per station proportional to weights
+  so the total number is the fleet size
+- make_placements(): creates the even and demand starting placements for fleet size
+- run_placement(): runs one day of requests against a starting placement and returns
+  requests served
+- evaluate_placement(): returns number of requests served and total for a placement
+  on one day of requests
+- compare_placements(): simulates multiple days and evaluates both placements each day
+for the same request
+- summarize_results(): creates a summary table, paired difference, and boxplot of
+- requests served per day
 
 ## examples
 
